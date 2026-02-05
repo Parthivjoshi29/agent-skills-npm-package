@@ -1,0 +1,23 @@
+{
+  "name": "antigravity-skills",
+  "version": "1.0.1",
+  "description": "My personal collection of AI agent skills",
+  "preferGlobal": true,
+  "bin": {
+    "antigravity-skills": "./install.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "skills",
+    "agent"
+  ],
+  "author": "",
+  "license": "ISC",
+  "files": [
+    "skills",
+    "install.js"
+  ]
+}
